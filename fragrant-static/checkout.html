@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Checkout | Fragrant</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="checkout">
+<header id="site-header"></header>
+<main class="wide">
+    <h1>Checkout</h1>
+    <p><a href="#" id="demo-link">Fill in example info</a> (test card, for the demo)</p>
+    <div id="messages"></div>
+    <div class="checkout-layout">
+        <form id="checkout-form" class="form" novalidate>
+            <h2>Shipping</h2>
+            <label>Full name <input type="text" id="c-name"></label>
+            <label>Email <input type="email" id="c-email"></label>
+            <label>Street address <input type="text" id="c-address"></label>
+            <div class="row three">
+                <label>City <input type="text" id="c-city"></label>
+                <label>State <input type="text" id="c-state" maxlength="2"></label>
+                <label>ZIP <input type="text" id="c-zip" maxlength="5"></label>
+            </div>
+            <h2>Payment</h2>
+            <label>Card number <input type="text" id="c-card" inputmode="numeric" autocomplete="off" placeholder="1234 5678 9012 3456"></label>
+            <div class="row two">
+                <label>Expires <input type="text" id="c-exp" placeholder="MM/YY" maxlength="5"></label>
+                <label>Security code <input type="text" id="c-cvv" maxlength="4" autocomplete="off"></label>
+            </div>
+            <button type="submit" id="pay-btn">Pay</button>
+        </form>
+        <aside class="product summary">
+            <h2>Order summary</h2>
+            <ul id="summary-list"></ul>
+            <p><a href="cart.html">Edit cart</a></p>
+        </aside>
+    </div>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
